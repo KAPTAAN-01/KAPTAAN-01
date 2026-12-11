@@ -1,26 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=230&section=header&text=Muhammad%20Awais&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20Developer%20%7C%20Cyber%20Security%20Enthusiast&descAlignY=56&descSize=17" alt="Muhammad Awais" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,100:00BFFF&height=230&section=header&text=Muhammad%20Awais&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cyber%20Security%20Student%20%7C%20Developer&descAlignY=56&descSize=17" alt="Muhammad Awais" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Full+Stack+Web+Developer;C%2B%2B+%26+8086+Assembly+Programmer;Building+the+Nafees+Mall+POS;Cyber+Security+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=650&lines=Cyber+Security+Student;Full+Stack+Web+Developer;C%2B%2B+%26+8086+Assembly+Programmer;Ethical+Hacking+Enthusiast;Network+Security+Learner" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/University-Riphah%20International%20University-0B3D91?style=for-the-badge" alt="Riphah International University" />
-  <img src="https://img.shields.io/badge/Semester-03-00BFFF?style=for-the-badge" alt="Semester 03" />
   <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-0B3D91?style=for-the-badge" alt="Islamabad, Pakistan" />
   <img src="https://komarev.com/ghpvc/?username=KAPTAAN-01&label=Profile%20Views&color=0B3D91&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ## 🚀 About Me
 
-I'm **Muhammad Awais**, a 3rd-semester Computer Science student at **Riphah International University, Islamabad**.
+I'm **Muhammad Awais**, a Cyber Security student at **Riphah International University, Islamabad**.
 
-I'm passionate about software development, problem-solving, and cyber security. I enjoy building practical applications and strengthening my programming fundamentals through hands-on projects — right now I'm building a complete cloud POS system for a real retail mall.
+I'm passionate about software development, problem-solving, and cyber security. I enjoy building practical applications and strengthening my programming fundamentals through hands-on projects.
 
-- 🎓 Currently pursuing Computer Science (CY3-1).
-- 🏬 Currently building: **Nafees Mall POS** — Fabrics & Garments editions.
 - 💻 Interested in Full Stack Development and Software Engineering.
 - 🔐 Passionate about Cyber Security and ethical hacking.
 - ⚙️ Experienced with C++, 8086 Assembly, and Web Technologies.
