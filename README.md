@@ -27,6 +27,12 @@ I'm passionate about software development, problem-solving, and cyber security. 
 - 🌱 Always learning and exploring new technologies.
 - 🎯 Focused on building useful projects and improving my skills.
 
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KAPTAAN-01&theme=tokyonight&no-frame=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -80,6 +86,14 @@ I'm passionate about software development, problem-solving, and cyber security. 
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+</p>
+
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -92,7 +106,7 @@ I'm passionate about software development, problem-solving, and cyber security. 
 </p>
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </p>
 
 <p align="center">
