@@ -48,10 +48,10 @@ I'm passionate about software development, problem-solving, and cyber security. 
 |---|---|---|
 | 🏬 **Nafees Mall POS System** | Cloud Point of Sale for Fabrics & Garments retail — billing, inventory, discount campaigns, suppliers, stock control, staff & payroll. *(Private — in development)* | JavaScript · React · Node.js · MongoDB |
 | 🎓 **[University Management System](https://github.com/KAPTAAN-01/university-management-system)** | MERN-stack application to manage university operations and academic information, deployed live on Vercel. | MongoDB · Express · React · Node.js |
-| ⚙️ **[8086 Assembly Language](https://github.com/KAPTAAN-01/Assembely-Language)** | COAL lab codes and a Mini Firewall semester project — registers, memory, ports and low-level logic in EMU8086. | x86 Assembly (8086) |
+| ⚙️ **[8086 Assembly Language](https://github.com/KAPTAAN-01/Assembely-Language)** | COAL lab codes and a Mini Firewall project — registers, memory, ports and low-level logic in EMU8086. | x86 Assembly (8086) |
 | 💻 **[C++ Practice Codes](https://github.com/KAPTAAN-01/cpp-codes)** | Programming fundamentals, OOP, data structures and problem-solving practice. | C++ |
 
-## 📚 Currently Learning
+## 📚 Learning Focus
 
 - 🔐 Cyber Security & Ethical Hacking
 - 🌐 Network Security and Computer Networks
